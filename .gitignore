@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/raw/*
+data/processed/*
+models/*
+results/*
+tensorboard_logs/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store

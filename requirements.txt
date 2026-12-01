@@ -1,0 +1,11 @@
+﻿gymnasium>=0.29
+stable-baselines3>=2.2
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+plotly>=5.24
+streamlit>=1.38
+pyyaml>=6.0
+tensorboard>=2.14
+scipy>=1.10
+pytest>=8.0
